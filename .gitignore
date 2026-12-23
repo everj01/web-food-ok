@@ -1,0 +1,20 @@
+# dependencias
+node_modules/
+
+# compilación y caché de Astro
+dist/
+.astro/
+
+# variables de entorno
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+
+# sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
